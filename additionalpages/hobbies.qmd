@@ -1,0 +1,6 @@
+---
+title: "Hobbies"
+format: html
+---
+
+I like to do puzzles and go on hikes.

@@ -1,11 +1,19 @@
 ---
-title: "kgagno01.github.io"
+title: "Kéryanne Gagnon"
+about:
+  template: jolla
+  image: images/virus.png
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/kgagno01
+    - icon: linkedIn
+      text: LinkedIn
+      href: www.linkedin.com/in/kéryanne-gagnon-423717264
 ---
 
-This is a Quarto website.
+**PhD Student in Microbiology and Immunology at UBC**
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
-
-```{r}
-1 + 1
-```
+### Education
+BSc, Honours in Microbiology and Immunology, UBC (2026)
+DEC, Health Sciences, Dawson College (2022)

@@ -2,8 +2,22 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "kgagno01.github.io",
+    "title": "Kéryanne Gagnon",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "PhD Student in Microbiology and Immunology at UBC\n\nEducation\nBSc, Honours in Microbiology and Immunology, UBC (2026) DEC, Health Sciences, Dawson College (2022)"
+  },
+  {
+    "objectID": "additionalpages/hobbies.html",
+    "href": "additionalpages/hobbies.html",
+    "title": "Hobbies",
+    "section": "",
+    "text": "I like to do puzzles and go on hikes."
+  },
+  {
+    "objectID": "courses.html",
+    "href": "courses.html",
+    "title": "Courses",
+    "section": "",
+    "text": "Here are some courses I’ve taken at UBC:\n\nSTAT 545A\nSTAT 545B\nMICB 506A"
   }
 ]
