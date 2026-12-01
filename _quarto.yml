@@ -5,11 +5,25 @@ project:
 website:
   title: "Welcome"
   navbar:
+    background: secondary
+    search: true
     left:
       - href: index.qmd
-        text: Home
+        text: " "
+        icon: house-door-fill
       - courses.qmd
-      - additionalpages/hobbies.qmd
+      - sidebar:hobbies
+
+  sidebar:
+    - id: hobbies
+      title: "Hobbies"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents: 
+        - href: additionalpages/hiking.qmd
+          text: "Hiking"
+        - additionalpages/puzzlebooks.qmd
 
 format:
   html:
