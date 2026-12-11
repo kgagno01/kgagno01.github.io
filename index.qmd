@@ -11,8 +11,11 @@ about:
       text: LinkedIn
       href: https://www.linkedin.com/in/k%C3%A9ryanne-gagnon-423717264/
 ---
-
+### Current position
 **PhD Student in Microbiology and Immunology at UBC**
+
+### Graduate student awards
+British Columbia Graduate Scholarship (2026)
 
 ### Education
 BSc, Honours in Microbiology and Immunology, UBC (2026)
