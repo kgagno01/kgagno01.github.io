@@ -8,3 +8,5 @@ Here are some courses I've taken at UBC:
 * [STAT 545A](https://ubc-stat.github.io/stat545/)
 * [STAT 545B](https://ubc-stat.github.io/stat545/)
 * MICB 506A
+* MICB 520C
+* MICB 520D

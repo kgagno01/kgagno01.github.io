@@ -23,8 +23,10 @@ website:
       contents: 
         - href: additionalpages/hiking.qmd
           text: "Hiking"
-        - additionalpages/puzzlebooks.qmd
-
+        - href: additionalpages/puzzlebooks.qmd
+          text: "Puzzle books"
+        - href: additionalpages/sports.qmd
+          text: "Sports"
 format:
   html:
     theme:
