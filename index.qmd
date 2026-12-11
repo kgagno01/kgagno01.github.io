@@ -2,14 +2,14 @@
 title: "Kéryanne Gagnon"
 about:
   template: jolla
-  image: images/virus.png
+  image: images/headshot.png
   links:
     - icon: github
       text: Github
       href: https://github.com/kgagno01
     - icon: linkedin
       text: LinkedIn
-      href: https://www.linkedin.com/in/kéryanne-gagnon-423717264
+      href: https://www.linkedin.com/in/k%C3%A9ryanne-gagnon-423717264/
 ---
 
 **PhD Student in Microbiology and Immunology at UBC**
