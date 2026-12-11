@@ -7,9 +7,9 @@ about:
     - icon: github
       text: Github
       href: https://github.com/kgagno01
-    - icon: linkedIn
+    - icon: linkedin
       text: LinkedIn
-      href: www.linkedin.com/in/kéryanne-gagnon-423717264
+      href: https://www.linkedin.com/in/kéryanne-gagnon-423717264
 ---
 
 **PhD Student in Microbiology and Immunology at UBC**
