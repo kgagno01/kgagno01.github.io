@@ -3,10 +3,42 @@ title: "Courses"
 editor: visual
 ---
 
-Here are some courses I've taken at UBC:
+## Here are some courses I've taken at UBC:
+
+## Graduate studies
 
 * [STAT 545A](https://ubc-stat.github.io/stat545/)
 * [STAT 545B](https://ubc-stat.github.io/stat545/)
 * MICB 506A
 * MICB 520C
 * MICB 520D
+
+## Undergraduate studies
+
+* ASTR 200
+* ANTH 227
+* BIOC 302
+* BIOC 402
+* BIOL 112
+* BIOL 200
+* BIOL 201
+* CHEM 233
+* CHEM 235
+* DSCI 100
+* FMST 210
+* FMST 314
+* MBIM 211
+* MBIM 212
+* MBIM 301
+* MBIM 302
+* MBIM 306
+* MBIM 308
+* MBIM 322
+* MBIM 323
+* MBIM 325
+* MBIM 406
+* MBIM 408
+* MBIM 449
+* MBIM 471
+* MBIM 475
+* NURS 180

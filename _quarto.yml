@@ -13,7 +13,8 @@ website:
         icon: house-door-fill
       - courses.qmd
       - sidebar:hobbies
-      - additionalpages/research.qmd
+      - href: additionalpages/research.qmd
+        text: "Research"
 
   sidebar:
     - id: hobbies
