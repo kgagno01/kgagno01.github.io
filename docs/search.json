@@ -18,16 +18,23 @@
     "href": "additionalpages/books.html",
     "title": "Books",
     "section": "",
-    "text": "Here are some books I enjoyed and highly recommend.\n\n\n\n\n\n\nCautionCaution\n\n\n\nThese books might make you lose track of time, resulting in missed deadlines, reduced sleep, unanswered messages, lower screen time and more. While these books are highly recommended, please proceed with caution.\n\n\n\nBook recommendations\n\n\n\n\n\n\n\n\nTitle\nAuthor\nPublication year\nGenre\n\n\n\n\nThe Thursday Murder Club\nRichard Osman\n2020\nMystery\n\n\nSix of Crows\nLeigh Bardugo\n2015\nFantasy\n\n\nFunny Story\nEmily Henry\n2024\nContemporary\n\n\nLessons in Chemistry\nBonnie Garmus\n2022\nHistorical\n\n\nAtmosphere\nTaylor Jenkins Reid\n2025\nHistorical\n\n\nThirteen\nSteve Cavanagh\n2018\nThriller",
+    "text": "Here are some books I enjoyed and highly recommend.\n\n\n\n\n\n\nCautionCaution\n\n\n\nThese books might make you lose track of time, resulting in missed deadlines, reduced sleep, unanswered messages, lower screen time and more. While these books are highly recommended, please proceed with caution.\n\n\n\nBook recommendations\n\n\n\n\n\n\n\n\nTitle\nAuthor\nPublication year\nGenre\n\n\n\n\nThe Thursday Murder Club\nRichard Osman\n2020\nMystery\n\n\nSix of Crows\nLeigh Bardugo\n2015\nFantasy\n\n\nFunny Story\nEmily Henry\n2024\nContemporary\n\n\nLessons in Chemistry\nBonnie Garmus\n2022\nHistorical\n\n\nAtmosphere: A Love Story\nTaylor Jenkins Reid\n2025\nHistorical\n\n\nThirteen\nSteve Cavanagh\n2018\nThriller",
     "crumbs": [
       "Books"
     ]
   },
   {
-    "objectID": "courses.html",
-    "href": "courses.html",
+    "objectID": "courses.html#graduate-studies",
+    "href": "courses.html#graduate-studies",
     "title": "Courses",
-    "section": "",
-    "text": "Here are some courses I’ve taken at UBC:\n\nSTAT 545A\nSTAT 545B\nMICB 506A\nMICB 520C\nMICB 520D"
+    "section": "Graduate studies",
+    "text": "Graduate studies\n\nSTAT 545A\nSTAT 545B\nMICB 506A\nMICB 520C\nMICB 520D"
+  },
+  {
+    "objectID": "courses.html#undergraduate-studies",
+    "href": "courses.html#undergraduate-studies",
+    "title": "Courses",
+    "section": "Undergraduate studies",
+    "text": "Undergraduate studies\n\nASTR 200\nANTH 227\nBIOC 302\nBIOC 402\nBIOL 112\nBIOL 200\nBIOL 201\nCHEM 233\nCHEM 235\nDSCI 100\nFMST 210\nFMST 314\nMBIM 211\nMBIM 212\nMBIM 301\nMBIM 302\nMBIM 306\nMBIM 308\nMBIM 322\nMBIM 323\nMBIM 325\nMBIM 406\nMBIM 408\nMBIM 449\nMBIM 471\nMBIM 475\nNURS 180"
   }
 ]
