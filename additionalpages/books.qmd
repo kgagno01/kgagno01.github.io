@@ -1,0 +1,25 @@
+---
+title: "Books"
+format: html
+---
+Here are some books I enjoyed and highly recommend.
+
+::: {.callout-caution appearance = "simple"}
+## Caution
+
+These books might make you lose track of time, resulting in missed deadlines, reduced sleep, unanswered messages, lower screen time and more.
+While these books are highly recommended, please proceed with caution.
+:::
+
+
+
+| Title                     | Author             | Publication year   | Genre      |
+|:-------------------------:|:------------------:|:------------------:|:----------:|
+|*The Thursday Murder Club* |Richard Osman       | 2020               |Mystery     |
+|*Six of Crows*             |Leigh Bardugo       | 2015               |Fantasy     |
+|*Funny Story*              |Emily Henry         | 2024               |Contemporary|
+|*Lessons in Chemistry*     |Bonnie Garmus       | 2022               |Historical  |
+|*Atmosphere: A Love Story* |Taylor Jenkins Reid | 2025               |Historical  |
+|*Thirteen*                 |Steve Cavanagh      | 2018               |Thriller    |
+
+: Book recommendations

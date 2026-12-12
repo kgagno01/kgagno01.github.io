@@ -13,6 +13,7 @@ website:
         icon: house-door-fill
       - courses.qmd
       - sidebar:hobbies
+      - additionalpages/research.qmd
 
   sidebar:
     - id: hobbies
@@ -23,10 +24,8 @@ website:
       contents: 
         - href: additionalpages/hiking.qmd
           text: "Hiking"
-        - href: additionalpages/puzzlebooks.qmd
-          text: "Puzzle books"
-        - href: additionalpages/sports.qmd
-          text: "Sports"
+        - href: additionalpages/books.qmd
+          text: "Books"
 format:
   html:
     theme:

@@ -14,10 +14,20 @@
     "text": "I like to do puzzles and go on hikes."
   },
   {
+    "objectID": "additionalpages/books.html",
+    "href": "additionalpages/books.html",
+    "title": "Books",
+    "section": "",
+    "text": "Here are some books I enjoyed and highly recommend.\n\n\n\n\n\n\nCautionCaution\n\n\n\nThese books might make you lose track of time, resulting in missed deadlines, reduced sleep, unanswered messages, lower screen time and more. While these books are highly recommended, please proceed with caution.\n\n\n\nBook recommendations\n\n\n\n\n\n\n\n\nTitle\nAuthor\nPublication year\nGenre\n\n\n\n\nThe Thursday Murder Club\nRichard Osman\n2020\nMystery\n\n\nSix of Crows\nLeigh Bardugo\n2015\nFantasy\n\n\nFunny Story\nEmily Henry\n2024\nContemporary\n\n\nLessons in Chemistry\nBonnie Garmus\n2022\nHistorical\n\n\nAtmosphere\nTaylor Jenkins Reid\n2025\nHistorical\n\n\nThirteen\nSteve Cavanagh\n2018\nThriller",
+    "crumbs": [
+      "Books"
+    ]
+  },
+  {
     "objectID": "courses.html",
     "href": "courses.html",
     "title": "Courses",
     "section": "",
-    "text": "Here are some courses I’ve taken at UBC:\n\nSTAT 545A\nSTAT 545B\nMICB 506A"
+    "text": "Here are some courses I’ve taken at UBC:\n\nSTAT 545A\nSTAT 545B\nMICB 506A\nMICB 520C\nMICB 520D"
   }
 ]
