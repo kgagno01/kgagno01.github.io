@@ -1,5 +1,11 @@
 ---
-title: "hiking"
+title: "Hiking"
 format: html
 ---
+## Favorite hikes
+* Garibaldi Lake, BC, Canada
+* Chief, BC, Canada
+* Mount Mansfield, VT, USA
 
+## Hikes to do
+* Panorama Ridge, BC, Canada

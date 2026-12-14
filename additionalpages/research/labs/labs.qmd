@@ -3,7 +3,7 @@ title: "Prior research experience"
 description: " "
 ---
 
-![From ShutterStock](lab.png){fig-align="center"}
+![ ](lab.png){fig-align="center"}
 
 Here are my previous research experiences, prior to starting my graduate studies.
 

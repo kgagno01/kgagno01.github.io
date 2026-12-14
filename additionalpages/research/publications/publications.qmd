@@ -3,7 +3,7 @@ title: "Publications"
 description: " "
 ---
 
-![lab](viruses.png)
+![ ](viruses.png){fig-align="center"}
 
 Here are my current publications:
 
