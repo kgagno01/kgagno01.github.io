@@ -2,10 +2,9 @@
 title: "Courses"
 editor: visual
 ---
+## Here are the courses I took at UBC.
 
-## Here are some courses I've taken at UBC:
-
-## Graduate studies
+### Graduate studies
 
 * [STAT 545A](https://ubc-stat.github.io/stat545/)
 * [STAT 545B](https://ubc-stat.github.io/stat545/)
@@ -13,7 +12,7 @@ editor: visual
 * MICB 520C
 * MICB 520D
 
-## Undergraduate studies
+### Undergraduate studies
 
 * ASTR 200
 * ANTH 227

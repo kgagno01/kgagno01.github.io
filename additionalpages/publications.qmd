@@ -1,0 +1,8 @@
+---
+title: "publications"
+format: html
+---
+
+Here are my current publications:
+
+1. Pérez-Vargas, J; Bautista-Sánchez, D; Oot, R; Thompson, C; Williams, D; Presley, L; Gordon, D; Schultz, A; Knight, K; Ennis, S; Scheibner, D; Kaushik, N; Olver, S; Gao, G; Park, J; Villanueva, I; Gagnon, K*; Kramptert, L; McArthur, S; Chew, L; Knock, E; Hetrick, B; Diederich, S; Roh, S; Nikura, M; Warner, B; Wilkens, S; Andersen, R; Jean, F. A reversible broadspectrum antiviral targets the human V-ATPase Vo domain. Nature Communications
