@@ -1,7 +1,8 @@
 ---
 title: "publications"
-format: html
+logo: "images/viruses.png"
 ---
+![lab](C:/Users/kerya/OneDrive/Documents/STAT545/kgagno01.github.io/images/viruses.png)
 
 Here are my current publications:
 
