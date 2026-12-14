@@ -5,7 +5,6 @@ description: " "
 
 ![ ](viruses.png){fig-align="center"}
 
-
 Below are the scientific articles I contributed to, which are published or under revision.
 
 ## Published work
