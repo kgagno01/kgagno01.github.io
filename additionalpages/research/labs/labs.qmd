@@ -1,15 +1,16 @@
 ---
 title: "Prior research experience"
-logo: "images/lab.png"
+description: " "
 ---
 
-![lab](C:/Users/kerya/OneDrive/Documents/STAT545/kgagno01.github.io/images/lab.png)
+![From ShutterStock](lab.png){fig-align="center"}
 
-### Prior lab experiences
-* Honours' thesis in the Jean lab, UBC (Sep. 2025-May 2026)
-* Co-op placement in the Jean lab, UBC (May 2025 - Aug. 2025)
-* Co-op placement in the FitzHarris lab, UdM (May 2024 - Dec. 2024)
-* WorkLearn Undergraduate Research Assistant in the Tokuyama lab, UBC (Sep. 2023 - Apr. 2024)
-* Summer internship in the FitzHarris lab, UdM (May 2023 - Aug. 2023)
-* Volunteer in the Samuels lab, UBC (Jan. 2023 - Apr. 2023)
-* Volunteer in the Favret lab, UdM (Jun. 2021 - Aug. 2021)
+Here are my previous research experiences, prior to starting my graduate studies.
+
+- Honours' thesis in the Jean lab, UBC (Sep. 2025-May 2026)
+- Co-op placement in the Jean lab, UBC (May 2025 - Aug. 2025)
+- Co-op placement in the FitzHarris lab, UdM (May 2024 - Dec. 2024)
+- WorkLearn Undergraduate Research Assistant in the Tokuyama lab, UBC (Sep. 2023 - Apr. 2024)
+- Summer internship in the FitzHarris lab, UdM (May 2023 - Aug. 2023)
+- Volunteer in the Samuels lab, UBC (Jan. 2023 - Apr. 2023)
+- Volunteer in the Favret lab, UdM (Jun. 2021 - Aug. 2021)
