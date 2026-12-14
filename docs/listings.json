@@ -2,5 +2,16 @@
   {
     "listing": "/additionalpages/research.html",
     "items": []
+  },
+  {
+    "listing": "/additionalpages/research/index.html",
+    "items": []
+  },
+  {
+    "listing": "/additionalpages/research/research.html",
+    "items": [
+      "/additionalpages/research/labs/labs.html",
+      "/additionalpages/research/publications/publications.html"
+    ]
   }
 ]

@@ -1,0 +1,9 @@
+---
+title: "labs"
+format: html
+image: C:/Users/kerya/OneDrive/Documents/STAT545/kgagno01.github.io/images/lab.png
+---
+![lab](C:/Users/kerya/OneDrive/Documents/STAT545/kgagno01.github.io/images/lab.png)
+
+
+Prior lab experiences

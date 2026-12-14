@@ -1,0 +1,9 @@
+---
+title: "Research"
+format: html
+listing:
+  contents: /
+  type: grid
+---
+
+Here are the research labs I have been involved with and my publications.
