@@ -15,7 +15,7 @@ website:
       - sidebar:hobbies
       - href: additionalpages/research/research.qmd
         text: "Research"
-    favicon: images/iav.png
+  favicon: iav.png
 
   sidebar:
     - id: hobbies
