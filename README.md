@@ -1,4 +1,4 @@
-## Assignment B4
+# Assignment B4
 
 This repository contains all the files needed to construct my personal professional 
 website.
@@ -8,6 +8,6 @@ It also contains links to my GitHub and LinkedIn profiles.
 
 It can be viewed at [https://kgagno01.github.io/](https://kgagno01.github.io/).
 
-#### Note regarding the use of AI
+### Note regarding the use of AI
 
 AI was not used in the making of this website.
