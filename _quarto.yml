@@ -5,7 +5,7 @@ project:
 website:
   title: "Welcome"
   navbar:
-    background: secondary
+    background: primary
     search: true
     left:
       - href: index.qmd
@@ -15,6 +15,7 @@ website:
       - sidebar:hobbies
       - href: additionalpages/research/research.qmd
         text: "Research"
+    favicon: images/iav.png
 
   sidebar:
     - id: hobbies
@@ -30,7 +31,7 @@ website:
 format:
   html:
     theme:
-      - cosmo
+      - pulse
       - brand
     css: styles.css
     toc: true
